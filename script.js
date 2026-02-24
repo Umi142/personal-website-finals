@@ -33,7 +33,7 @@ createApp({
             games: [
                 { title: "Cat on Sea", desc: "Help the cat get all the foods!", url: "public/games/cat_sea/index.html", image: "public/games/cat_sea/cat-gameplay.gif" },
                 { title: "Catch the Cat", desc: "Click as fast as you can!", url: "public/games/click_the_cat/index.html", image: "public/games/click_the_cat/cat.jpeg" },
-                { title: "Trap the Cat", desc: "Don't let the cat fall!", url: "public/games/simple_catch_cat/index.html", image: "public/games/simple_catch_cat/cat.png" }
+                { title: "Bounce", desc: "Don't let the cat fall!", url: "public/games/simple_catch_cat/index.html", image: "public/games/simple_catch_cat/cat.png" }
             ]
         }
     },
